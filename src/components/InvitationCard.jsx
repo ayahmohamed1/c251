@@ -160,20 +160,6 @@ export default function InvitationCard() {
           {config.event.childrenNotice}
         </p>
 
-        {/* حقل اسم الضيف */}
-        <div className="mt-12 w-full max-w-sm z-20">
-          <input
-            type="text"
-            placeholder="guest name" 
-            className="w-full rounded-full border px-6 py-3 text-center text-sm tracking-[0.1em] text-gold-ink transition-all duration-300 focus:outline-none focus:ring-2 border-[#B1935C] placeholder:text-[#B1935C]/70 focus:ring-[#B1935C]/50 bg-white/40 shadow-inner"
-            style={{
-              fontFamily: 'serif',
-              backgroundColor: '#E1D0C9',
-            }}
-          />
-          <div className="mt-2 h-px w-24 mx-auto" style={{ backgroundColor: `${goldColor}80` }}></div>
-        </div>
-
       </Reveal>
     </section>
   )
