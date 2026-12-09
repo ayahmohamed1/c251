@@ -71,7 +71,7 @@ const config = {
   // ── Venue ───────────────────────────────────────────────
   venue: {
     name: 'Republican Guards Club',
-    addressLine1: '',
+    addressLine1: 'Kindly join us at Gardenia Hall, located on the 2nd floor.🤍',
     addressLine2: '',
     // Google Maps search link for the venue
     mapLinkUrl: 'https://maps.app.goo.gl/HAmAghbh7G6JfqGk9?g_st=aw',

@@ -16,8 +16,8 @@ export default function VenueMap() {
         </div>
 
         <h2 className="mt-6 font-display text-3xl text-ink sm:text-4xl">{venue.name}</h2>
-        {venue.addressLine1 && <p className="mt-2 text-sm text-ink-soft">{venue.addressLine1}</p>}
-        {venue.addressLine2 && <p className="text-sm text-ink-soft">{venue.addressLine2}</p>}
+        {venue.addressLine1 && <p className="mt-3 text-base leading-relaxed text-ink-soft">{venue.addressLine1}</p>}
+        {venue.addressLine2 && <p className="text-base text-ink-soft">{venue.addressLine2}</p>}
         <p className="mt-3 text-xs uppercase tracking-widest text-gold-ink">
           {event.dayLabel}, {event.dateLabel} · {event.timeLabel}
         </p>
